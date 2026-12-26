@@ -18,7 +18,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 107.149.35.6
+  server: 107.149.35.15
   port: 11371
   udp: true
   type: vmess
@@ -28,6 +28,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 66.151.34.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
+  tls: true
+  reality-opts:
+    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
+    short-id: '92'
+  servername: 5post-gate.x5.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  tls: true
+  servername: trx.tools
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +62,8 @@ proxy-groups:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +71,7 @@ proxy-groups:
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
 rules:
 - MATCH,PROXIES
