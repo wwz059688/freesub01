@@ -5,18 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - xiaohe
-  server: 158.247.225.206
-  port: 1270
+  server: 129.154.61.196
+  port: 800
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaohe
-  server: 158.247.197.93
+  server: 158.247.218.240
   port: 52014
   udp: true
   type: vless
@@ -42,18 +39,18 @@ proxies:
   servername: www.apple.com
   client-fingerprint: firefox
 - name: 🇰🇷 韩国 (South Korea) 04 - xiaohe
-  server: 89.19.49.175
-  port: 443
+  server: 158.247.197.93
+  port: 52014
   udp: true
   type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: f0b83ca39040cf62
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
