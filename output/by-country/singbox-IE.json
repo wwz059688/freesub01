@@ -54,14 +54,7 @@
       "tls": {
         "enabled": true,
         "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
